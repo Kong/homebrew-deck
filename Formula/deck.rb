@@ -5,11 +5,11 @@
 class Deck < Formula
   desc "Declarative configuration for Kong"
   homepage "https://github.com/kong/deck"
-  version "1.71.0"
+  version "1.72.0"
 
   on_macos do
-    url "https://github.com/Kong/deck/releases/download/v1.71.0/deck_1.71.0_darwin_all.tar.gz"
-    sha256 "969d2099e7f14f06f68f8b52a4f95bcaa3fccdc4c5c6a399df3749c56ac025fd"
+    url "https://github.com/Kong/deck/releases/download/v1.72.0/deck_1.72.0_darwin_all.tar.gz"
+    sha256 "e995ed95824a5fd6775b0f54b7ec6ce2cc2b3ab2ef026a591b5089a4347b8908"
 
     def install
       bin.install "deck"
@@ -19,8 +19,8 @@ class Deck < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/Kong/deck/releases/download/v1.71.0/deck_1.71.0_linux_amd64.tar.gz"
-        sha256 "05a08461de2e50c26f6ec3db729ecaff31556eb7d4eeb5cffa3c2212fe200b48"
+        url "https://github.com/Kong/deck/releases/download/v1.72.0/deck_1.72.0_linux_amd64.tar.gz"
+        sha256 "04a311e165ff2be698c23bf6215aa869da5a2107f351982081623069ed76b21f"
 
         def install
           bin.install "deck"
@@ -29,8 +29,8 @@ class Deck < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/Kong/deck/releases/download/v1.71.0/deck_1.71.0_linux_arm64.tar.gz"
-        sha256 "8c9f686aa7539a857e412cefbaecb94b5f09f2fc55c981a1196c6414ca7562f4"
+        url "https://github.com/Kong/deck/releases/download/v1.72.0/deck_1.72.0_linux_arm64.tar.gz"
+        sha256 "011b8aaabfe22d335d698a73c0c401f222b68f738ff19a0cd16a7365965c7281"
 
         def install
           bin.install "deck"
